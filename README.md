@@ -1,23 +1,34 @@
-[![MasterHead](https://thumbs.dreamstime.com/b/big-data-science-analysis-business-technology-concept-virtual-screen-big-data-science-analysis-business-technology-concept-145015243.jpg)](https://www.dreamstime.com/)
-<h1 align="center">Hi 👋, I'm Daud Fernando</h1>
-<h3 align="center">A passionate tech data guy related from Indonesia</h3>
-<img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+# Hi, I'm Daud Fernando
 
-- 🔭 I’m currently working on [Tender+](tenderplus.id)
+**Data Engineering & Analytics | Banking & Financial Services**
 
-- 🌱 I’m currently learning **Github and Python for Data Science**
+I work in digital banking performance management at Maybank Indonesia, where I use SQL, Python, and analytics to turn transactional data into actionable business insights. My portfolio focuses on reliable data pipelines, data quality, financial analytics, and cloud data platforms.
 
-- 👨‍💻 All of my projects are available at [https://jemi.so/daudfernando](https://jemi.so/daudfernando)
+Based in Indonesia · Open to international Data Engineer, Analytics Engineer, and Data Analyst opportunities, including roles with visa sponsorship.
 
-- 📝 I regularly write articles on [https://dev.to/daudfernando](https://dev.to/daudfernando)
+## Selected projects
 
-- 💬 Ask me about **Database, Data Processing, BI Tools**
+| Project | Business problem & engineering approach | Technologies |
+| --- | --- | --- |
+| [Financial Market & IDR Exposure Monitoring](https://github.com/daudfernando/financial-market-idr-monitoring) | Monitor the indicative IDR value of US financial stocks using exchange rates and historical market prices. Combines batch ingestion and historical event replay, data validation, reconciliation, and analytical marts. | Python, Airflow, Kafka, Spark, GCS, BigQuery, dbt, Docker |
+| [FX Rate Monitoring & Trend Pipeline](https://github.com/daudfernando/fx-rates-orchestrator-local) | Automate daily exchange-rate monitoring for treasury and cross-border exposure analysis. Implements resumable historical backfill, incremental loading, idempotent processing, and reporting-ready models. | Python, Airflow, BigQuery, SQL, Docker, Looker Studio |
+| [NYC Taxi Database Analytics](https://github.com/daudfernando/nyc_taxi_database_analytics) | Turn raw trip records into trustworthy operational and revenue insights. Uses Bronze/Silver/Gold layers, audit logging, data-quality rules, and 23 business questions with SQL outputs. | PostgreSQL, Python, SQL, Docker |
+| [NYC Green Taxi Cloud Data Pipeline](https://github.com/daudfernando/jcdeah-009-daudcp-capstone3) | Integrate batch and replayed/synthetic streaming records into a shared analytical layer, with event validation, quarantine, deduplication, freshness checks, and reconciliation. | GCS, BigQuery, Pub/Sub, Airflow, dbt, Python, Docker |
 
-- 📫 How to reach me **daudfernando36@gmail.com**
+## Technical focus
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+- **Data engineering:** batch and streaming ingestion, orchestration, incremental processing, idempotency, data quality, reconciliation, and dimensional modelling.
+- **Languages & databases:** Python, SQL, Oracle, PostgreSQL, BigQuery.
+- **Platforms & tools:** Apache Airflow, Apache Kafka, Apache Spark, Google Cloud, dbt, Docker, Git.
+- **Analytics:** digital banking performance, payment transaction analysis, financial data, KPI reporting, and business intelligence.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+## Professional interests
+
+I am particularly interested in building auditable and dependable data systems for payments, digital banking, treasury, and financial services.
+
+My public portfolio uses public or synthetic data and is independent of my employer's internal systems. Historical market-data replay is a simulation, not a live trading feed. Project documentation describes implementation assumptions and limitations.
+
+## Connect
+
+- [Technical articles on DEV Community](https://dev.to/daudfernando)
+- [Email](mailto:daudfernando36@gmail.com)
